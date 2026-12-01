@@ -1,0 +1,30 @@
+:root{
+    --cor-caixa: #3a2760;
+}
+
+.caixa-principal {
+    width: 100%;
+    max-width: 450px;
+    background-color: var(--cor-caixa);
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(43, 26, 69, 0,25);
+    padding: 25%;
+    overflow: hidden;
+}
+
+.bolinha-etapas{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: var(--cor-caixa-clara);
+    color: var(--cor-texto-suave);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 14px;
+    z-index: 2;
+    transition: all 0.3s ease;
+
+
+}   
